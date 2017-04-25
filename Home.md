@@ -24,11 +24,24 @@ The classes and sub-classes used to analyze images and store image analysis resu
 * CellLabel - A MATLAB class that stores and processes image segmentation.
 * Registration - A MATLAB class to register images.
 
-## Using the MATscopeAnalysis classes and tools
+## Using the MATscopeAnalysis classes
 
-### The Results files
+### Results 
 
 Since this MATLAB library was written with the primary goal of studying live-cell responses this documentation will mainly provide information on how to use the features designed for that purpose. 
-Therefore, the main class that will be used to store results is **MultiPosotionSingleCellResults**.
+Therefore, the main class that will be used to store results is **MultiPosotionSingleCellResults** and more detailed information on its use can be found [here](MultiPositionSingleCellResults_use).
 
+### CellLabel
 
+Segmentation (**need to update**)
+
+### Registration
+
+**Add description**
+
+## Using MATscopeAnalysis tools
+
+### Manual Segmentation GUI - **StackROIgui**
+
+Run ```StackROIgui``` from the command line to bring up a GUI for defining and editing manually assigned cell ROIs. 
+ 
